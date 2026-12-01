@@ -163,6 +163,7 @@ sup {font-size: 0.55em; line-height: 1em}
 	.navigationInt #n3 {padding-left: 23em}
 	.navigationInt #n4 {padding-left: 21em}
 	.navigationInt #n5 {padding-left: 41.6em}
+	.navigationInt #n6 {padding-left: 19em}
 
 @media screen and (max-height:760px){.navigationInt ul{padding-top:8em; }}
 @media screen and (max-height:700px){.navigationInt ul{padding-top:5em; font-size: 0.95em }}
@@ -748,6 +749,7 @@ body {font-size: 0.72em}
 	.navigationInt #n3 {padding-left: 15em}
 	.navigationInt #n4 {padding-left: 13em}
 	.navigationInt #n5 {padding-left: 33.6em}
+	.navigationInt #n6 {padding-left: 14em}
 	
 #presentation h2, #presentation h1 {font-size:3.7em; width: 90%; margin-left: auto; margin-right: auto}
 	#presentation h2 br, #presentation h1 br {display: none}
@@ -883,6 +885,7 @@ body {font-size: 0.72em}
 .navigationInt #n3 {padding-left:0em}
 .navigationInt #n4 {padding-left:0em}
 .navigationInt #n5 {padding-left:0em}
+.navigationInt #n6 {padding-left:0em}
 	
 #presentation h2, #presentation h1 {font-size:2.8em; padding-top: 4em; padding-bottom: 3em;}
 	.pres2G {width: 80%; float: none; padding-top: 5em;}
@@ -1122,3 +1125,10 @@ html.esmiInspectOpen, html.esmiInspectOpen body {overflow: hidden}
 
 /* Heading kept for search engines and screen readers, not shown */
 .esmiVisuallyHidden {position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0}
+
+/* Home: "Our prototypes" section (blocJ outside #apropos, so it carries the #apropos text styles itself) */
+.esmiProtoHome {margin-top: 12em; margin-bottom: 14em}
+.esmiProtoHome h2 {color:#03424c; font-size: 2.2em; font-family: 'BO2', sans-serif; text-transform: uppercase; font-weight: 400; line-height:1.2em; display: block; padding-bottom: 1em}
+.esmiProtoHome p {color:#03424c; font-size: 1.15em; font-weight: 400; display: block; letter-spacing: 0.03em; margin-top:0; padding-top: 0.3em; line-height: 1.9em}
+.esmiProtoHome .blocJdroite a {display: block}
+@media screen and (max-width: 900px) {.esmiProtoHome {margin-top: 8em; margin-bottom: 9em} .esmiProtoHome h2 {font-size: 1.9em} .esmiProtoHome p {font-size: 1.1em}}

@@ -1,3 +1,4 @@
 export-report.txt
 .DS_Store
 Thumbs.db
+*.bak
