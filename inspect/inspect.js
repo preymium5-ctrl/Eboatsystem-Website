@@ -225,7 +225,7 @@ function focusPart(model, nodes, info, animate) {
   $('.ins-eyebrow').textContent = `CUSTOMIZE · ${String(info.number).padStart(2, '0')} / ${info.total}`;
   $('#ins-title').innerHTML = `<span class="ins-serif">${info.name}.</span><span class="ins-sans">Made yours.</span>`;
   $('.ins-hint').textContent = `${info.note}. Drag to rotate, scroll or pinch to zoom.`;
-  document.title = `Customize the ${info.name.toLowerCase()} | ESMI E-Boat`;
+  document.title = `Customize the ${info.name.toLowerCase()} | ESMI Modular Boat`;
   if (animate || !flight) fly(overview, animate ? 1.1 : 1.6);
   else flight.to = overview;
 }
