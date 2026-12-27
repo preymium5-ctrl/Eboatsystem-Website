@@ -1132,3 +1132,46 @@ html.esmiInspectOpen, html.esmiInspectOpen body {overflow: hidden}
 .esmiProtoHome p {color:#03424c; font-size: 1.15em; font-weight: 400; display: block; letter-spacing: 0.03em; margin-top:0; padding-top: 0.3em; line-height: 1.9em}
 .esmiProtoHome .blocJdroite a {display: block}
 @media screen and (max-width: 900px) {.esmiProtoHome {margin-top: 8em; margin-bottom: 9em} .esmiProtoHome h2 {font-size: 1.9em} .esmiProtoHome p {font-size: 1.1em}}
+
+/* About: Meet the Founders */
+#apropos .esmiMeet {width: 75%; max-width: 1150px; margin: 12em auto 0}
+#apropos .esmiMeet p {color: #2b4a50; font-size: 1.15em; line-height: 1.85em; letter-spacing: .02em; padding: 0; margin: 1.1em 0 0}
+#apropos .esmiMeet p strong {font-weight: 600; color: #03424c}
+#apropos .esmiMeetIntro, #apropos .esmiVision {text-align: center; max-width: 54em; margin: 0 auto}
+#apropos .esmiMeet h2 {font-size: 3.4em; line-height: 1.2em; padding: 0}
+#apropos .esmiMeet p.esmiLead {color: #07817f; font-size: 1.5em; line-height: 1.5em; font-weight: 500; margin-top: .9em}
+#apropos .esmiProfile {display: grid; grid-template-columns: 41% 1fr; gap: 8%; align-items: center; margin-top: 8em}
+#apropos #herbert-villadelrey {grid-template-columns: 1fr 41%}
+#apropos #herbert-villadelrey .esmiProfileImg {order: 2}
+#apropos .esmiRole {color: #07817f; font-weight: 700; letter-spacing: .16em; text-transform: uppercase}
+#apropos .esmiProfile h3 {color: #03424c; font-family: 'BO2', sans-serif; font-weight: 400; text-transform: uppercase; font-size: 2.6em; line-height: 1.15em; margin: .3em 0 0; padding: 0}
+#apropos .esmiProfile h4 {color: #07817f; font-family: 'QS', sans-serif; font-weight: 600; text-transform: none; font-size: 1.35em; line-height: 1.45em; margin: .7em 0 0; padding: 0}
+#apropos .esmiVision {margin-top: 11em}
+#apropos .esmiQuestion {color: #03424c; font-family: 'BO2', sans-serif; font-weight: 400; font-size: 2.7em; line-height: 1.45em; text-align: center; max-width: 24em; margin: 2.4em auto}
+#apropos .esmiQuestion + .esmiVision {margin-top: 0}
+#apropos .esmiPrinciples {list-style: none; margin: 5em 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4.5em 5%; text-align: center}
+#apropos .esmiPrinciples svg {width: 3.9em; height: 3.9em; color: #08aeac}
+#apropos .esmiPrinciples strong {display: block; color: #03424c; font-family: 'BO2', sans-serif; font-weight: 400; text-transform: uppercase; font-size: 1.5em; line-height: 1.25em; margin-top: .7em}
+#apropos .esmiPrinciples p {font-size: 1.1em; line-height: 1.65em; margin-top: .6em}
+#apropos .esmiTagline {position: relative; margin-top: 11em; overflow: hidden; background: #03424c}
+#apropos .esmiTagline img {display: block; width: 100%; height: 42vw; max-height: 86vh; min-height: 24em; object-fit: cover; object-position: 78% 60%}
+#apropos .esmiTagline::after {content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(3,40,47,.78) 0%, rgba(3,40,47,.5) 42%, rgba(3,40,47,0) 72%)}
+#apropos .esmiTagline p {position: absolute; z-index: 2; left: 12.5%; bottom: 14%; margin: 0; padding: 0; color: #fff; font-family: 'BO2', sans-serif; font-size: 4em; line-height: 1.2em; letter-spacing: .01em}
+#apropos .esmiTagline b {display: block; font-family: 'QS', sans-serif; font-weight: 700; font-size: .32em; letter-spacing: .3em}
+#apropos .esmiTagline span {display: block}
+@media screen and (max-width: 900px) {
+#apropos .esmiMeet {width: 88%; margin-top: 9em}
+#apropos .esmiMeet p, #apropos .esmiPrinciples p {font-size: 1.35em; line-height: 1.7em}
+#apropos .esmiMeet h2 {font-size: 2.8em}
+#apropos .esmiMeet p.esmiLead {font-size: 1.6em}
+#apropos .esmiProfile, #apropos #herbert-villadelrey {display: block; margin-top: 6em}
+#apropos .esmiProfileImg {width: 86%; margin: 0 auto 2.8em}
+#apropos .esmiProfile h4 {font-size: 1.55em}
+#apropos .esmiVision {margin-top: 8em}
+#apropos .esmiQuestion {font-size: 2.1em; margin: 2em auto}
+#apropos .esmiTagline {margin-top: 8em}
+#apropos .esmiTagline img {height: 110vw; max-height: none}
+#apropos .esmiTagline::after {background: linear-gradient(0deg, rgba(3,40,47,.82) 0%, rgba(3,40,47,.35) 45%, rgba(3,40,47,0) 75%)}
+#apropos .esmiTagline p {left: 6%; bottom: 7%; font-size: 3em}
+}
+@media screen and (max-width: 640px) {#apropos .esmiPrinciples {grid-template-columns: 1fr; gap: 3.6em}}
