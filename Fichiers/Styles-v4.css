@@ -164,6 +164,7 @@ sup {font-size: 0.55em; line-height: 1em}
 	.navigationInt #n4 {padding-left: 21em}
 	.navigationInt #n5 {padding-left: 41.6em}
 	.navigationInt #n6 {padding-left: 19em}
+	.navigationInt #n7 {padding-left: 41.6em}
 
 @media screen and (max-height:760px){.navigationInt ul{padding-top:8em; }}
 @media screen and (max-height:700px){.navigationInt ul{padding-top:5em; font-size: 0.95em }}
@@ -750,6 +751,7 @@ body {font-size: 0.72em}
 	.navigationInt #n4 {padding-left: 13em}
 	.navigationInt #n5 {padding-left: 33.6em}
 	.navigationInt #n6 {padding-left: 14em}
+	.navigationInt #n7 {padding-left: 33.6em}
 	
 #presentation h2, #presentation h1 {font-size:3.7em; width: 90%; margin-left: auto; margin-right: auto}
 	#presentation h2 br, #presentation h1 br {display: none}
@@ -886,6 +888,7 @@ body {font-size: 0.72em}
 .navigationInt #n4 {padding-left:0em}
 .navigationInt #n5 {padding-left:0em}
 .navigationInt #n6 {padding-left:0em}
+.navigationInt #n7 {padding-left:0em}
 	
 #presentation h2, #presentation h1 {font-size:2.8em; padding-top: 4em; padding-bottom: 3em;}
 	.pres2G {width: 80%; float: none; padding-top: 5em;}
@@ -1176,3 +1179,20 @@ html.esmiInspectOpen, html.esmiInspectOpen body {overflow: hidden}
 #apropos .esmiTagline p {left: 6%; bottom: 7%; font-size: 3em}
 }
 @media screen and (max-width: 640px) {#apropos .esmiPrinciples {grid-template-columns: 1fr; gap: 3.6em}}
+
+/* Film on the home page: plays by itself while on screen; only a small speaker mark while it is silent */
+.esmiFilm {margin-top: 12em; margin-bottom: 14em}
+.esmiFilm header {text-align: center; max-width: 60em; margin: 0 auto 4em}
+.esmiFilm h2 {color: #03424c; font-family: 'BO2', sans-serif; text-transform: uppercase; font-weight: 400; font-size: 3.1em; line-height: 1.3em; text-wrap: balance}
+.esmiFilm header p {color: #2b4a50; font-size: 1.3em; line-height: 1.7em; max-width: 38em; margin: 1.2em auto 0}
+.esmiFilm header p strong {font-weight: 600}
+.esmiFilmPlayer {position: relative; aspect-ratio: 16 / 9; background: #03222a; overflow: hidden; cursor: pointer; -webkit-tap-highlight-color: transparent}
+.esmiFilmPlayer video {display: block; width: 100%; height: 100%; object-fit: cover}
+.esmiFilmPlayer button {position: absolute; right: 2.2%; top: 4%; width: 44px; height: 44px; padding: 10px; border: 0; border-radius: 50%; background: rgba(3,34,42,.45); color: #fff; cursor: pointer; opacity: 0; transition: opacity .35s}
+.esmiFilmPlayer button svg {display: block; width: 24px; height: 24px}
+.esmiFilmPlayer .off, .esmiFilmPlayer.isSilent .on {display: none}
+.esmiFilmPlayer.isSilent .off {display: inline}
+.esmiFilmPlayer.isSilent button, .esmiFilmPlayer button:focus-visible {opacity: 1}
+@media (hover: hover) {.esmiFilmPlayer:hover button {opacity: 1}}
+.esmiFilmPlayer button:focus-visible {outline: 3px solid #2ec2bf; outline-offset: 2px}
+@media screen and (max-width: 900px) {.esmiFilm {margin-top: 8em; margin-bottom: 9em} .esmiFilm h2 {font-size: 2.5em}}

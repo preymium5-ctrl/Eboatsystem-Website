@@ -1,0 +1,100 @@
+/* ESMI store: product cards, cart panel, checkout. Uses the site's fonts and colours. */
+.st {width: 83%; max-width: 1500px; margin: 0 auto; color: #0e2a2f; font-size: 1rem; line-height: 1.6}
+.st [hidden], .stCart [hidden], .stCartBtn[hidden] {display: none !important}
+.stSection {padding-top: 7rem}
+.st h2, .stCart h2 {color: #03424c; font-family: 'BO2', sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(1.9rem, 3.4vw, 3rem); line-height: 1.15; text-wrap: balance}
+.stSection > p {margin: 1rem 0 0; max-width: 38rem; color: #2b4a50; font-size: 1.05rem}
+.stGrid {list-style: none; margin: 2.8rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 3.4rem 2.4rem}
+.stCard {display: flex; flex-direction: column}
+.stCard img {display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: #e4e8e8}
+.stCard h3 {color: #03424c; font-family: 'BO2', sans-serif; font-weight: 400; text-transform: uppercase; font-size: 1.55rem; line-height: 1.2; margin: 1.3rem 0 0}
+.stCard p {margin: .5rem 0 1.3rem; color: #2b4a50}
+.stBuy {margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem 1rem; border-top: 1px solid #c9d6d7; padding-top: 1rem}
+.stPrice {font-weight: 600; color: #03424c}
+
+.stBtn {display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .5rem 1.4rem; border: 1px solid #03424c; border-radius: 999px; background: #03424c; color: #fff;
+	font: 600 .95rem/1.2 'QS', sans-serif; letter-spacing: .02em; text-align: center; cursor: pointer; transition: background .25s, color .25s}
+.stBtn:hover {background: #07626f}
+.stBtn.stPlain {background: transparent; color: #03424c}
+.stBtn.stPlain:hover {background: #03424c; color: #fff}
+.stBtn:disabled {opacity: .6; cursor: default}
+.st :focus-visible, .stCart :focus-visible, .stCartBtn:focus-visible {outline: 3px solid #08aeac; outline-offset: 3px}
+#stDoneTitle:focus, #stFallback:focus {outline: none}
+
+/* cart button, left of the menu button */
+.stCartBtn {position: fixed; z-index: 800; top: 28px; right: 103px; height: 63px; padding: 0 1.2rem; border: 0; background: #03424c; color: #fff; font: 600 1rem 'QS', sans-serif; display: flex; align-items: center; gap: .6rem; cursor: pointer}
+.stCartBtn:hover {background: #07626f}
+.stCartBtn b {min-width: 1.6rem; padding: .1rem .35rem; border-radius: 999px; background: #fff; color: #03424c; font-size: .9rem; text-align: center}
+@media screen and (max-width: 1650px) {.stCartBtn {top: 22px; right: 82px; height: 50px}}
+
+/* cart panel */
+.stCart {position: fixed; inset: 0 0 0 auto; width: min(28rem, 100%); height: 100%; max-height: none; max-width: none; margin: 0; padding: 0; border: 0; background: #fff; color: #0e2a2f; font: 400 1rem/1.5 'QS', sans-serif; overscroll-behavior: contain}
+.stCart::backdrop {background: rgba(2, 28, 33, .55)}
+.stCart > div {min-height: 100%; box-sizing: border-box; padding: 1.8rem; display: flex; flex-direction: column}
+.stCartTop {display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-bottom: 1rem}
+.stCart h2 {font-size: 2rem}
+.stCartEnd {margin-top: auto; padding-top: 1.5rem}
+.stCartEnd .stBtn {width: 100%; box-sizing: border-box; margin-top: 1.2rem}
+
+.stLines {list-style: none; margin: 0; padding: 0}
+.stLine {display: grid; grid-template-columns: 72px 1fr auto; gap: 1rem; align-items: center; padding: 1rem 0; border-top: 1px solid #c9d6d7}
+.stLine img {width: 72px; height: 54px; object-fit: cover; display: block; background: #e4e8e8}
+.stLine strong {display: block; color: #03424c; font-weight: 600; line-height: 1.3}
+.stLinePrice {color: #2b4a50; font-size: .92rem}
+.stQty {display: flex; align-items: center}
+.stQty b {min-width: 1.7rem; text-align: center; font-weight: 600}
+.stStep {width: 40px; height: 40px; border: 1px solid #9fb6b9; border-radius: 50%; background: #fff; color: #03424c; font: 600 1.15rem/1 'QS', sans-serif; cursor: pointer}
+.stStep:hover {border-color: #03424c}
+.stStep:disabled {opacity: .4; cursor: default}
+.stTotals {margin: 0; padding-top: .8rem; border-top: 1px solid #c9d6d7}
+.stTotals div {display: flex; justify-content: space-between; gap: 1rem; padding: .25rem 0}
+.stTotals dt, .stTotals dd {margin: 0}
+.stTotals .stTotal {font-weight: 600; color: #03424c; font-size: 1.1rem}
+
+/* checkout */
+.stCheckoutPage {padding: 9rem 0 8rem; min-height: 60vh}
+.stHome {position: absolute; top: 28px; left: 8.5%; z-index: 20}
+.stHome img {display: block; width: 110px; height: auto}
+.stCols {display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 3rem 5rem; align-items: start; margin-top: 2.8rem}
+.stForm fieldset {border: 0; margin: 0 0 2.6rem; padding: 0; min-width: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem 1.4rem}
+.stForm legend, .stSummary h3 {padding: 0; margin: 0 0 1.1rem; color: #03424c; font: 400 1.5rem/1.2 'BO2', sans-serif; text-transform: uppercase}
+.stField {display: block; font-weight: 600; color: #03424c; font-size: .95rem}
+.stField small {font-weight: 400; color: #2b4a50; font-size: .9rem}
+.stWide {grid-column: 1 / -1}
+.stField input, .stField select, .stField textarea, #stOrderText {display: block; width: 100%; box-sizing: border-box; margin-top: .4rem; padding: .7rem .8rem; min-height: 48px; border: 1px solid #7d979b; border-radius: 4px; background: #fff; color: #0e2a2f;
+	font: 400 1rem/1.4 'QS', sans-serif; -webkit-user-select: text; user-select: text}
+.stField textarea, #stOrderText {min-height: 7rem; resize: vertical}
+.stPay {display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; grid-column: 1 / -1}
+.stPay label {display: flex; align-items: center; gap: .6rem; min-height: 52px; box-sizing: border-box; padding: .5rem 1rem; border: 1px solid #7d979b; border-radius: 4px; font-weight: 600; color: #03424c; cursor: pointer}
+.stPay label:has(:checked) {border-color: #03424c; box-shadow: inset 0 0 0 1px #03424c; background: #eef5f5}
+.stPay input, .stAgree input {width: 20px; height: 20px; flex: none; margin: 0; accent-color: #03424c}
+.stAgree {display: flex; gap: .8rem; align-items: flex-start; color: #2b4a50}
+.stAgree a, .st p a {color: #03424c; text-decoration: underline; text-underline-offset: .2em}
+.stForm .stBtn {margin-top: 1.6rem; min-width: 14rem; min-height: 52px}
+#stPayNote {margin: 1rem 0 0; color: #2b4a50}
+#stError {margin: 1rem 0 0; color: #8a4b00; font-weight: 600}
+#stError:empty {display: none}
+.stTrap {position: absolute; left: -9999px}
+#stFallback {margin-top: 1.8rem; padding: 1.4rem; background: #eef5f5}
+#stFallback p {margin: 0 0 1rem}
+#stFallback .stBtn {margin: 0 .6rem .8rem 0; min-width: 0}
+.stSummary {background: #eef5f5; padding: 1.8rem; position: sticky; top: 100px}
+.stSummary img {background: #fff}
+#stDone p, .stEmpty p {font-size: 1.1rem; max-width: 38rem; margin: 1.2rem 0 1.8rem}
+
+@media screen and (max-width: 900px) {
+	.stCols {grid-template-columns: minmax(0, 1fr)}
+	.stSummary {position: static; order: -1}
+}
+@media screen and (max-width: 710px) {
+	.st {width: 90%}
+	.stSection {padding-top: 5rem}
+	.stHome {left: 5%} .stHome img {width: 84px}
+	.stForm fieldset, .stPay {grid-template-columns: minmax(0, 1fr)}
+	.stCart > div {padding: 1.2rem}
+	.stForm .stBtn {width: 100%}
+	.stForm #stFallback .stBtn {width: auto}
+}
+@media (prefers-reduced-motion: reduce) {.stBtn {transition: none}}
+/* small screens: the logo is centred at the top, so the cart button moves to the bottom corner */
+@media screen and (max-width: 980px) {.stCartBtn {top: auto; bottom: 18px; right: 18px; height: 54px; border-radius: 999px; box-shadow: 0 4px 18px rgba(2, 28, 33, .3)}}

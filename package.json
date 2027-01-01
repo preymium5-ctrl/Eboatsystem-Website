@@ -1,0 +1,21 @@
+{
+  "name": "esmi-website",
+  "version": "1.0.0",
+  "description": "ESMI website",
+  "main": "index.html",
+  "scripts": {
+    "start": "node server.js",
+    "serve": "npx serve -l 3000 .",
+    "py": "python serve.py"
+  },
+  "keywords": [
+    "esmi",
+    "electric-boat"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "nodemailer": "^11.4.1"
+  },
+  "private": true
+}

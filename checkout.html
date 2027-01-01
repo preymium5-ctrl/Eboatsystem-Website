@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Checkout | ESMI store</title>
+<meta name="description" content="Place your order for ESMI boat parts and service plans.">
+ 
+<meta name="keywords" content="ESMI store, electric boat parts Philippines, boat battery module, marine solar panel, boat seat, helm console, boat service plan, MARINA registration">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<meta name="geo.placename" content="Coron, Palawan, Philippines">
+<meta name="geo.region" content="PH-PLW">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" href="Images/esmi/favicon/esmi-favicon-32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="Images/esmi/favicon/esmi-favicon-96.png" sizes="96x96">
+<link rel="icon" type="image/png" href="Images/esmi/favicon/esmi-favicon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="Images/esmi/favicon/esmi-favicon-180.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#05444e">
+<script>document.documentElement.className+="H";</script>
+<link rel="stylesheet" type="text/css" href="Fichiers/Styles-v4.css" media="screen">
+<link rel="stylesheet" type="text/css" href="Fichiers/store.css">
+
+<!-- Auteur du developpement sur-mesure pour KLR architecte d'intérieur : Herve Augoyat - https://www.ah-book.com 
+ Copie ou modification interdite sans accord ecrit de l'auteur -->
+</head>
+<body>
+<img src="Images/loader.gif" alt="" id="load">
+
+<div id="page">
+	
+	<a href="index.html" class="stHome"><img src="Images/ESMI-logo.png" alt="ESMI, Eboat System Merchandising Incorporated"></a>
+	<main class="st stCheckoutPage">
+		<p data-store-fail hidden>The checkout could not load. Reload the page, or write to <a href="mailto:info@eboatsystem.com">info@eboatsystem.com</a>.</p>
+		<div id="stDone" hidden>
+			<h2 id="stDoneTitle" tabindex="-1" role="status"></h2>
+			<p id="stDoneText"></p>
+			<a class="stBtn" href="store.html">Back to the store</a>
+		</div>
+		<div id="stCheckout">
+			<h1 class="esmiVisuallyHidden">ESMI store checkout</h1>
+			<h2>Checkout</h2>
+			<div class="stEmpty" data-when-empty hidden>
+				<p>Your cart is empty.</p>
+				<a class="stBtn" href="store.html">Go to the store</a>
+			</div>
+			<div class="stCols" data-when-full hidden>
+				<form id="stForm" class="stForm">
+					<fieldset>
+						<legend>Your details</legend>
+						<label class="stField stWide">Full name<input name="name" autocomplete="name" required minlength="2" maxlength="100"></label>
+						<label class="stField">Email<input name="email" type="email" autocomplete="email" required maxlength="150"></label>
+						<label class="stField">Mobile number<input name="phone" type="tel" autocomplete="tel" required minlength="7" maxlength="40"></label>
+					</fieldset>
+					<fieldset>
+						<legend>Delivery and boat</legend>
+						<label class="stField stWide">Street and barangay<input name="address" autocomplete="street-address" required minlength="4" maxlength="250"></label>
+						<label class="stField">Town and province<input name="city" autocomplete="address-level2" required minlength="2" maxlength="120"></label>
+						<label class="stField">Your boat<select name="boat">
+							<option value="">Choose one</option>
+							<option>ESMI Modular Boat</option>
+							<option>ESMI electric bangka</option>
+							<option>My own boat with the ESMI propulsion system</option>
+							<option>Another boat</option>
+						</select></label>
+						<label class="stField stWide">Notes <small>(optional)</small><textarea name="notes" maxlength="1500"></textarea></label>
+					</fieldset>
+					<fieldset>
+						<legend>How you want to pay</legend>
+						<div class="stPay">
+							<label><input type="radio" name="method" value="gcash" required> GCash</label>
+							<label><input type="radio" name="method" value="paymaya"> Maya</label>
+							<label><input type="radio" name="method" value="card"> Card</label>
+						</div>
+					</fieldset>
+					<div class="stTrap" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+					<label class="stAgree"><input type="checkbox" name="consent" required><span>ESMI may use these details to handle my order, as explained in the <a href="legal-notice.html#store-orders" target="_blank">legal notice</a>.</span></label>
+					<button type="submit" class="stBtn" id="stPlace">Place order</button>
+					<p id="stPayNote"></p>
+					<p id="stError" role="alert"></p>
+					<div id="stFallback" tabindex="-1" role="alert" hidden>
+						<p><strong>Your order was not sent.</strong> Please send it by email instead. Open it in your email app, or copy it and send it to info@eboatsystem.com.</p>
+						<a class="stBtn" id="stMail" href="mailto:info@eboatsystem.com">Open in email app</a><button type="button" class="stBtn stPlain" id="stCopy">Copy order</button>
+						<textarea id="stOrderText" readonly aria-label="Your order as text"></textarea>
+					</div>
+				</form>
+				<aside class="stSummary" aria-label="Your order">
+					<h3>Your order</h3>
+					<ul class="stLines" data-cart-lines></ul>
+					<dl class="stTotals" data-cart-totals></dl>
+				</aside>
+			</div>
+		</div>
+	</main>
+
+	<div id="echangeons" class="ano0">
+		<div class="echange"><a href="contact.html"><span>Let’s build <br>your solar boat </span><br><b><img src="Images/Plus2.png" alt="Contact ESMI"></b></a></div>
+		<ul class="pagesG">
+			<li class="any1"><a href="index.html"><i>01</i><span>Home</span></a></li>
+			<li class="any1"><a href="about.html"><i>02</i><span>About</span></a></li>
+			<li class="any1"><a href="services.html"><i>03</i><span>Services</span></a></li>
+			<li class="any1"><a href="portfolio.html"><span>Portfolio</span><i>04</i></a></li>
+		</ul>
+		<ul class="pagesD">
+			<li class="any1"><a href="contact.html"><i>05</i><span>Contact</span></a></li>
+			<li class="any1"><a href="journal.html"><span>Journal</span><i>06</i></a></li>
+			<li class="any1"><a href="prototypes.html"><span>Prototypes</span><i>07</i></a></li>
+			<li class="any1"><a href="store.html" class="echangeMactif"><span>Store</span><i>08</i></a></li>
+		</ul>
+		<div class="ret"></div>
+	</div>
+	
+	
+	
+	
+	<div id="bas" class="ano0 Texteselect">
+		<a href="index.html" id="logobas"><img src="Images/ESMI-logo.png" alt="ESMI, Eboat System Merchandising Incorporated"></a>
+		
+		<div class="col1">
+			
+			<ul>
+				<li><a href="mailto:info@eboatsystem.com" class="lien">info@eboatsystem.com</a></li>
+				<li><a href="mailto:support@eboatsystem.com" class="lien">support@eboatsystem.com</a></li>
+			</ul>
+		</div>
+		
+		<div class="basplus">
+			<ul class="reseaux"><li><span class="reseauIcon"><img src="Images/Instagram.png" alt="Instagram"></span></li>
+				<li><span class="reseauIcon"><img src="Images/Linkedin.png" alt="LinkedIn"></span></li>
+				<li><span class="reseauIcon"><img src="Images/GoogleMap.png" alt="Google Maps"></span></li>
+				<li><span class="reseauIcon"><img src="Images/Houzz.png" alt="Houzz"></span></li>
+				<li><span class="reseauIcon"><img src="Images/Pinterest.png" alt="Pinterest"></span></li>
+				<li><span class="reseauIcon"><img src="Images/Facebook.png" alt="Facebook"></span></li>
+			</ul>
+			<a href="legal-notice.html" id="mentions" class="lien">Legal notice &amp; Site credits</a>
+		</div>
+		<div class="ret"></div>
+	</div>	
+	
+</div>
+	
+
+
+	
+	
+	
+<div class="navigation">
+	<div class="navigationInt">
+		<ul>
+			<li class="iG" id="n0"><a href="index.html"><i>01</i> <span>Home</span></a></li>
+			<li class="iG" id="n1"><a href="about.html"><i>02</i> <span>About</span></a></li>
+			<li class="iG" id="n2"><a href="services.html"><i>03</i> <span>Services</span></a></li>
+			<li class="iD" id="n3"><a href="portfolio.html"><span>Portfolio</span> <i>04</i></a></li>
+			<li class="iG" id="n4"><a href="contact.html"><i>05</i> <span>Contact</span></a></li>
+			<li class="iD" id="n5"><a href="journal.html"><span>Journal</span> <i>06</i></a></li>
+			<li class="iG" id="n6"><a href="prototypes.html"><i>07</i> <span>Prototypes</span></a></li>
+			<li class="iG" id="n7"><a href="store.html" class="mactifnav"><i>08</i> <span>Store</span></a></li>
+		</ul>
+	</div>
+</div>	
+
+	
+	
+	
+	
+<div id="btmenu"><div id="lignes"><i id="b1"></i><i id="b2"></i><i id="b3"></i></div><div id="fermer"><b></b><b></b></div></div>
+<div id="remonte"><img src="Images/remonter.png" alt=""></div>	
+<div id="MOB"></div>
+<div id="MOB2"></div>
+
+<div id="testeur"></div>
+<script src="Fichiers/LIB2025-3127.js"></script> 
+<script src="Fichiers/Comportements-v4.js"></script>
+<script src="Fichiers/store.js"></script>
+
+</body>
+</html>

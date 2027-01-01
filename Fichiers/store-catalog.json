@@ -1,0 +1,18 @@
+{
+  "help": "ESMI store items and prices. price: pesos as a plain number, e.g. 15000. null shows 'Price on request'. deliveryFee: pesos for any order with parts; 0 = free; null = quoted per order. Online payment is only offered when every item in the order has a price and the delivery fee is set.",
+  "currency": "PHP",
+  "deliveryFee": null,
+  "items": [
+    { "id": "battery-module", "group": "parts", "name": "Battery module", "text": "Spare or replacement module for your ESMI battery pack.", "price": null, "image": "/Images/esmi/store/esmi-store-battery-module.jpg", "alt": "White marine battery module with a red and a black terminal." },
+    { "id": "solar-panel", "group": "parts", "name": "Solar panel", "text": "One panel for the solar roof that shades the deck and charges the batteries.", "price": null, "image": "/Images/esmi/store/esmi-store-solar-module.jpg", "alt": "A single solar panel with dark blue cells." },
+    { "id": "solar-roof-frame", "group": "parts", "name": "Solar roof frame", "text": "Aluminium posts and roof frame that carry the solar panels.", "price": null, "image": "/Images/esmi/store/esmi-store-canopy-frame.jpg", "alt": "Aluminium solar roof frame standing on four posts." },
+    { "id": "helm-console", "group": "parts", "name": "Helm console", "text": "Captain's console with steering wheel and windscreen.", "price": null, "image": "/Images/esmi/store/esmi-store-helm-console.jpg", "alt": "White helm console with a black steering wheel and a dark windscreen." },
+    { "id": "seat", "group": "parts", "name": "Seat", "text": "Cushioned seat with armrests and base, for captain or passengers.", "price": null, "image": "/Images/esmi/store/esmi-store-seat.jpg", "alt": "Light grey boat seat with armrests on a dark base." },
+    { "id": "deck-panel", "group": "parts", "name": "Deck panel", "text": "Non-slip deck panel that bolts in place of the old one.", "price": null, "image": "/Images/esmi/store/esmi-store-deck-panel.jpg", "alt": "Dark grey non-slip deck panel." },
+    { "id": "railing-set", "group": "parts", "name": "Railing set", "text": "Rails, posts and corners for the whole deck.", "price": null, "image": "/Images/esmi/store/esmi-store-railing-set.jpg", "alt": "Metal railing set with posts, laid out in the shape of the deck." },
+    { "id": "service-plan", "group": "services", "name": "ESMI service plan", "text": "Battery health checks, system updates and battery replacement over the years.", "price": null, "image": "/Images/esmi/store/esmi-store-service-plan.jpg", "alt": "A technician on a dock looking over the hull of an ESMI Modular Boat." },
+    { "id": "battery-check", "group": "services", "name": "Battery health check", "text": "A technician checks your battery pack and tells you how it is doing.", "price": null, "image": "/Images/esmi/store/esmi-store-battery-check.jpg", "alt": "A technician testing a white marine battery module with a handheld tester." },
+    { "id": "crew-training", "group": "services", "name": "Captain and crew training", "text": "Driving, charging and daily checks, taught on your boat.", "price": null, "image": "/Images/esmi/store/esmi-store-crew-training.jpg", "alt": "An instructor guiding a learner at the helm of an ESMI boat." },
+    { "id": "registration-help", "group": "services", "name": "MARINA registration help", "text": "Guidance through registration and the paperwork your boat needs.", "price": null, "image": "/Images/esmi/store/esmi-store-registration-help.jpg", "alt": "An ESMI staff member and a boat owner going through forms on a dock." }
+  ]
+}
