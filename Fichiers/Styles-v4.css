@@ -1196,3 +1196,4 @@ html.esmiInspectOpen, html.esmiInspectOpen body {overflow: hidden}
 @media (hover: hover) {.esmiFilmPlayer:hover button {opacity: 1}}
 .esmiFilmPlayer button:focus-visible {outline: 3px solid #2ec2bf; outline-offset: 2px}
 @media screen and (max-width: 900px) {.esmiFilm {margin-top: 8em; margin-bottom: 9em} .esmiFilm h2 {font-size: 2.5em}}
+.esmiWhat {margin-bottom: 0} .esmiWhat header {margin-bottom: 0} .esmiWhat a {color: inherit; text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px} .esmiWhat a:hover {color: #05747f}
